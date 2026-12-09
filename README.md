@@ -1,8 +1,8 @@
-Chichi's Crochet
+# Chichi's Crochet
 
 A simple website for Chichi's Crochet, a small private crochet business featuring handmade crochet products and creations.
 
-Features
+# Features
 
 Home page introducing the shop
 
@@ -10,7 +10,7 @@ Product gallery showcasing crochet creations
 
 Contact page for customer inquiries
 
-Built With
+# Built With
 
 HTML
 
